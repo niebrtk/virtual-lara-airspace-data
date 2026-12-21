@@ -178,6 +178,465 @@
     },
     "EPTR292": {
       "airspaces": ["EPTR292A", "EPTR292B"]
+    },
+    "EPBA": {
+      "airspaces": ["ATZ EPBA"]
+    },
+    "EPBA 3A": {
+      "airspaces": ["EPTR3A"]
+    },
+    "EPBA 3B": {
+      "airspaces": ["EPTR3B"]
+    },
+    "EPBA 3C": {
+      "airspaces": ["EPTR3C"]
+    },
+    "EPBC": {
+      "airspaces": ["ATZ EPBC A", "ATZ EPBC B"]
+    },
+    "EPBC A1": {
+      "airspaces": ["ATZ EPBC A1"]
+    },
+    "EPBC 25": {
+      "airspaces": ["EPTR25"]
+    },
+    "EPBC 150A": {
+      "airspaces": ["EPTR150A"]
+    },
+    "EPBC 150B": {
+      "airspaces": ["EPTR150B"]
+    },
+    "EPBC 150C": {
+      "airspaces": ["EPTR150C"]
+    },
+    "EPBC 150D": {
+      "airspaces": ["EPTR150D"]
+    },
+    "EPBC 150E": {
+      "airspaces": ["EPTR150E"]
+    },
+    "EPBC 150F": {
+      "airspaces": ["EPTR150F"]
+    },
+    "EPBC 150G": {
+      "airspaces": ["EPTR150G"]
+    },
+    "EPBC 150H": {
+      "airspaces": ["EPTR150H"]
+    },
+    "EPBK": {
+      "airspaces": ["ATZ EPBK"]
+    },
+    "EPBK 59": {
+      "airspaces": ["EPTR59"]
+    },
+    "EPBY": {
+      "airspaces": ["ATZ EPBY"]
+    },
+    "EPCD": {
+      "airspaces": ["EPTR68A", "EPTR68B"]
+    },
+    "EPCD 68A": {
+      "airspaces": ["EPTR68A"]
+    },
+    "EPCD 68B": {
+      "airspaces": ["EPTR68B"]
+    },
+    "EPEL": {
+      "airspaces": ["ATZ EPEL"]
+    },
+    "EPEL 190": {
+      "airspaces": ["EPTR190"]
+    },
+    "EPGI": {
+      "airspaces": ["ATZ EPGI"]
+    },
+    "EPGL": {
+      "airspaces": ["ATZ EPGL A", "ATZ EPGL B"]
+    },
+    "EPGL 26A": {
+      "airspaces": ["EPTR26A"]
+    },
+    "EPGL 26B": {
+      "airspaces": ["EPTR26B"]
+    },
+    "EPGY": {
+      "airspaces": ["EPTR64"]
+    },
+    "EPIN": {
+      "airspaces": ["EPTR293"]
+    },
+    "EPJG": {
+      "airspaces": ["ATZ EPJG"]
+    },
+    "EPJG 12": {
+      "airspaces": ["EPTR12"]
+    },
+    "EPJG TS40": {
+      "airspaces": ["EPTS40"]
+    },
+    "EPJG TS41": {
+      "airspaces": ["EPTS41"]
+    },
+    "EPJG TS42": {
+      "airspaces": ["EPTS42"]
+    },
+    "EPJG TS43": {
+      "airspaces": ["EPTS43"]
+    },
+    "EPJG TS45": {
+      "airspaces": ["EPTS45"]
+    },
+    "EPJG TS46": {
+      "airspaces": ["EPTS46"]
+    },
+    "EPJS": {
+      "airspaces": ["EPTS40", "EPTS41", "EPTS42", "EPTS43", "EPTS45", "EPTS46"]
+    },
+    "EPJS TS40": {
+      "airspaces": ["EPTS40"]
+    },
+    "EPJS TS41": {
+      "airspaces": ["EPTS41"]
+    },
+    "EPJS TS42": {
+      "airspaces": ["EPTS42"]
+    },
+    "EPJS TS43": {
+      "airspaces": ["EPTS43"]
+    },
+    "EPJS TS45": {
+      "airspaces": ["EPTS45"]
+    },
+    "EPJS TS46": {
+      "airspaces": ["EPTS46"]
+    },
+    "EPKA": {
+      "airspaces": ["ATZ EPKA"]
+    },
+    "EPKA 66": {
+      "airspaces": ["EPTR66"]
+    },
+    "EPKB": {
+      "airspaces": ["ATZ EPKB"]
+    },
+    "EPKB 39": {
+      "airspaces": ["EPTR39"]
+    },
+    "EPKE": {
+      "airspaces": ["ATZ EPKE"]
+    },
+    "EPKE 62": {
+      "airspaces": ["EPTR62"]
+    },
+    "EPKG": {
+      "airspaces": ["EPTR32"]
+    },
+    "EPKI": {
+      "airspaces": ["EPTR28"]
+    },
+    "EPKM": {
+      "airspaces": ["ATZ EPKM"]
+    },
+    "EPKM 26A": {
+      "airspaces": ["EPTR26A"]
+    },
+    "EPKM 26B": {
+      "airspaces": ["EPTR26B"]
+    },
+    "EPKP": {
+      "airspaces": ["ATZ EPKP"]
+    },
+    "EPKP 72A": {
+      "airspaces": ["EPTR72A"]
+    },
+    "EPKP 72B": {
+      "airspaces": ["EPTR72B"]
+    },
+    "EPKP 72C": {
+      "airspaces": ["EPTR72C"]
+    },
+    "EPKP 72D": {
+      "airspaces": ["EPTR72D"]
+    },
+    "EPKR": {
+      "airspaces": ["ATZ EPKR"]
+    },
+    "EPKR 15A": {
+      "airspaces": ["EPTR15A"]
+    },
+    "EPKR 15B": {
+      "airspaces": ["EPTR15B"]
+    },
+    "EPKR 15C": {
+      "airspaces": ["EPTR15C"]
+    },
+    "EPKR 57": {
+      "airspaces": ["EPTR57"]
+    },
+    "EPLR": {
+      "airspaces": ["ATZ EPLR"]
+    },
+    "EPLR 170": {
+      "airspaces": ["EPTR170"]
+    },
+    "EPLS": {
+      "airspaces": ["ATZ EPLS"]
+    },
+    "EPLS 36": {
+      "airspaces": ["EPTR36"]
+    },
+    "EPLU": {
+      "airspaces": ["ATZ EPLU"]
+    },
+    "EPLU 30": {
+      "airspaces": ["EPTR30"]
+    },
+    "EPML": {
+      "airspaces": ["ATZ EPML"]
+    },
+    "EPML 10A": {
+      "airspaces": ["EPTR10A"]
+    },
+    "EPML 10B": {
+      "airspaces": ["EPTR10B"]
+    },
+    "EPML 10C": {
+      "airspaces": ["EPTR10C"]
+    },
+    "EPML 10D": {
+      "airspaces": ["EPTR10D"]
+    },
+    "EPML 10E": {
+      "airspaces": ["EPTR10E"]
+    },
+    "EPML 10F": {
+      "airspaces": ["EPTR10F"]
+    },
+    "EPMR": {
+      "airspaces": ["ATZ EPMR"]
+    },
+    "EPMR 171": {
+      "airspaces": ["EPTR171"]
+    },
+    "EPMX": {
+      "airspaces": ["EPTR73"]
+    },
+    "EPMY": {
+      "airspaces": ["EPTR19"]
+    },
+    "EPNC": {
+      "airspaces": ["EPTR200", "EPTR201A", "EPTR201B"]
+    },
+    "EPNC 200": {
+      "airspaces": ["EPTR200"]
+    },
+    "EPNC 201A": {
+      "airspaces": ["EPTR201A"]
+    },
+    "EPNC 201B": {
+      "airspaces": ["EPTR201B"]
+    },
+    "EPNL": {
+      "airspaces": ["ATZ EPNL"]
+    },
+    "EPNL 1A": {
+      "airspaces": ["EPTR1A"]
+    },
+    "EPNL 1B": {
+      "airspaces": ["EPTR1B"]
+    },
+    "EPNL 14A": {
+      "airspaces": ["EPTR14A"]
+    },
+    "EPNL 14B": {
+      "airspaces": ["EPTR14B"]
+    },
+    "EPNL 14C": {
+      "airspaces": ["EPTR14C"]
+    },
+    "EPNL 14D": {
+      "airspaces": ["EPTR14D"]
+    },
+    "EPNL 15A": {
+      "airspaces": ["EPTR15A"]
+    },
+    "EPNL 15B": {
+      "airspaces": ["EPTR15B"]
+    },
+    "EPNL 15C": {
+      "airspaces": ["EPTR15C"]
+    },
+    "EPNL 43": {
+      "airspaces": ["EPTR43"]
+    },
+    "EPNT": {
+      "airspaces": ["ATZ EPNT"]
+    },
+    "EPNT 1A": {
+      "airspaces": ["EPTR1A"]
+    },
+    "EPNT 1B": {
+      "airspaces": ["EPTR1B"]
+    },
+    "EPNT 14A": {
+      "airspaces": ["EPTR14A"]
+    },
+    "EPNT 14B": {
+      "airspaces": ["EPTR14B"]
+    },
+    "EPNT 14C": {
+      "airspaces": ["EPTR14C"]
+    },
+    "EPNT 14D": {
+      "airspaces": ["EPTR14D"]
+    },
+    "EPNT 55": {
+      "airspaces": ["EPTR55"]
+    },
+    "EPOD": {
+      "airspaces": ["ATZ EPOD"]
+    },
+    "EPOD 13": {
+      "airspaces": ["EPTR13"]
+    },
+    "EPOK": {
+      "airspaces": ["ATZ EPOK"]
+    },
+    "EPOM": {
+      "airspaces": ["ATZ EPOM"]
+    },
+    "EPOM 9": {
+      "airspaces": ["EPTR9"]
+    },
+    "EPOP": {
+      "airspaces": ["ATZ EPOP"]
+    },
+    "EPOP 63": {
+      "airspaces": ["EPTR63"]
+    },
+    "EPPB": {
+      "airspaces": ["ATZ EPPB"]
+    },
+    "EPPB 58": {
+      "airspaces": ["EPTR58"]
+    },
+    "EPPG": {
+      "airspaces": ["ATZ EPPG"]
+    },
+    "EPPI": {
+      "airspaces": ["EPTR2"]
+    },
+    "EPPK": {
+      "airspaces": ["ATZ EPPK"]
+    },
+    "EPPL": {
+      "airspaces": ["ATZ EPPL"]
+    },
+    "EPPT": {
+      "airspaces": ["ATZ EPPT A", "ATZ EPPT B"]
+    },
+    "EPPT 33A": {
+      "airspaces": ["EPTR33A"]
+    },
+    "EPPT 33B": {
+      "airspaces": ["EPTR33B"]
+    },
+    "EPPZ": {
+      "airspaces": ["EPTR37"]
+    },
+    "EPRG": {
+      "airspaces": ["ATZ EPRG"]
+    },
+    "EPRG 8": {
+      "airspaces": ["EPTR8"]
+    },
+    "EPRJ": {
+      "airspaces": ["ATZ EPRJ"]
+    },
+    "EPRP": {
+      "airspaces": ["ATZ EPRP"]
+    },
+    "EPRU": {
+      "airspaces": ["EPTR61"]
+    },
+    "EPSD": {
+      "airspaces": ["ATZ EPSD"]
+    },
+    "EPSK": {
+      "airspaces": ["ATZ EPSK"]
+    },
+    "EPSK 34": {
+      "airspaces": ["EPTR34"]
+    },
+    "EPST": {
+      "airspaces": ["ATZ EPST"]
+    },
+    "EPST 40A": {
+      "airspaces": ["EPTR40A"]
+    },
+    "EPST 40B": {
+      "airspaces": ["EPTR40B"]
+    },
+    "EPSU": {
+      "airspaces": ["ATZ EPSU"]
+    },
+    "EPSU 27": {
+      "airspaces": ["EPTR27"]
+    },
+    "EPSW": {
+      "airspaces": ["EPTR152"]
+    },
+    "EPSY": {
+      "airspaces": ["ATZ EPSY"]
+    },
+    "EPTO": {
+      "airspaces": ["ATZ EPTO"]
+    },
+    "EPTO 35": {
+      "airspaces": ["EPTR35"]
+    },
+    "EPWK": {
+      "airspaces": ["ATZ EPWK"]
+    },
+    "EPWK 60A": {
+      "airspaces": ["EPTR60A"]
+    },
+    "EPWK 60B": {
+      "airspaces": ["EPTR60B"]
+    },
+    "EPWS": {
+      "airspaces": ["ATZ EPWS A", "ATZ EPWS B"]
+    },
+    "EPWS 7": {
+      "airspaces": ["EPTR7"]
+    },
+    "EPWT": {
+      "airspaces": ["ATZ EPWT"]
+    },
+    "EPZA": {
+      "airspaces": ["ATZ EPZA"]
+    },
+    "EPZA 29": {
+      "airspaces": ["EPTR29"]
+    },
+    "EPZP": {
+      "airspaces": ["ATZ EPZP"]
+    },
+    "EPZP 46": {
+      "airspaces": ["EPTR46"]
+    },
+    "EPZR": {
+      "airspaces": ["ATZ EPZR"]
+    },
+    "EPZR 3A": {
+      "airspaces": ["EPTR3A"]
+    },
+    "EPZR 3B": {
+      "airspaces": ["EPTR3B"]
+    },
+    "EPZR 3C": {
+      "airspaces": ["EPTR3C"]
     }
   }
 }
