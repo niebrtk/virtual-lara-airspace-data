@@ -200,6 +200,9 @@
     "EPBC 25": {
       "airspaces": ["EPTR25"]
     },
+    "EPBC 150": {
+      "airspaces": ["EPTR150A", "EPTR150B", "EPTR150C", "EPTR150D", "EPTR150E", "EPTR150F", "EPTR150G", "EPTR150H"]
+    },
     "EPBC 150A": {
       "airspaces": ["EPTR150A"]
     },
